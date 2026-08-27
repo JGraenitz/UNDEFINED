@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08675a1626b71014ba99f66ff08406a7, type: 3}
+  m_Name: Wall Jump
+  m_EditorClassIdentifier: Assembly-CSharp::Skill
+  skillId: walljump
+  displayName: Wall Jump
+  description: 
+  cost: 3
+  addMoveSpeed: 0
+  addJumpForce: 0
+  addAirJumps: 0
+  unlockJump: 0
+  unlockDoubleJump: 0
+  unlockWallJump: 1
+  prerequisites: []
